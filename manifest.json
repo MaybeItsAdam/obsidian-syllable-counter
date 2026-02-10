@@ -1,0 +1,10 @@
+{
+    "id": "syllable-counter",
+    "name": "Syllable Counter",
+    "version": "1.0.0",
+    "minAppVersion": "0.15.0",
+    "description": "Counts syllables in selections, current sections, and displays a line-by-line count overlay.",
+    "author": "MaybeItsAdam",
+    "authorUrl": "https://github.com/MaybeItsAdam/obsidian-syllable-counter",
+    "isDesktopOnly": false
+}

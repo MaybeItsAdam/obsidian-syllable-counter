@@ -1,0 +1,10 @@
+/* Syllable Counter Plugin Styles */
+
+.syllable-count-widget {
+	padding-left: 8px;
+	color: var(--text-muted);
+	font-size: 0.8em;
+	font-family: var(--font-monospace);
+	user-select: none;
+	pointer-events: none;
+}
